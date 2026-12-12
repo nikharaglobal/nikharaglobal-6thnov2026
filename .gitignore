@@ -1,0 +1,9 @@
+node_modules/
+.sites-runtime/
+.sites-checkout/
+*.log
+.env*
+qa-results/
+preview-check.cjs
+functionality-check.cjs
+refine-source.py

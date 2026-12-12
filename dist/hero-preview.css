@@ -1,0 +1,154 @@
+/* Hero headline and dashboard, matching the supplied design references. */
+.hero h1 {
+  color: #172e32;
+  font-weight: 650;
+}
+.hero h1 .hero-decisions {
+  display: inline-block;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -2px;
+  color: #256357;
+}
+.preview-scene {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 24px 7px 95px;
+  color: #243b42;
+}
+.preview-scene .scene-orbit {
+  position: absolute;
+  width: 88%;
+  aspect-ratio: 1;
+  left: 6%;
+  top: -13px;
+  border: 1px solid #dbe3cf;
+  border-radius: 50%;
+  background: radial-gradient(circle, #e2e8d6 0%, #eaf0df 55%, transparent 70%);
+}
+.preview-scene .scene-orbit::after {
+  content: '';
+  position: absolute;
+  inset: 26px;
+  border: 1px dashed #cbd8bc;
+  border-radius: 50%;
+}
+.preview-scene .close-window {
+  position: relative;
+  width: 100%;
+  background: white;
+  border: 1px solid #e0e5db;
+  border-radius: 11px;
+  box-shadow: 0 18px 50px -20px #2c493d26;
+  transform: rotate(-2deg);
+  overflow: hidden;
+}
+.preview-scene .window-bar {
+  height: 39px;
+  border-bottom: 1px solid #edf0e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 17px;
+  color: #75857d;
+  font-size: 7px;
+  letter-spacing: 1.5px;
+}
+.preview-scene .window-bar > svg {width: 13px; height: 13px;}
+.preview-scene .window-dots {display: flex; gap: 4px;}
+.preview-scene .window-dots i {width: 5px; height: 5px; border-radius: 50%; background: #dae1d8;}
+.preview-scene .close-body {padding: 25px 26px 23px;}
+.preview-scene .close-title {display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 22px;}
+.preview-scene .preview-kicker {font-size: 8px; letter-spacing: 1px; color: #73838a;}
+.preview-scene .close-title h2 {font-size: 22px; letter-spacing: -.6px; line-height: 1.4; margin: 3px 0 0; font-weight: 550;}
+.preview-scene .sample-tag {display: inline-block; background: #edf3ea; color: #54724a; font-size: 9px; letter-spacing: .5px; padding: 4px 9px; border-radius: 3px; font-weight: 650;}
+.preview-scene .sample-stats {display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #e7ebe4; border-radius: 6px; margin-bottom: 25px; padding: 16px 17px; gap: 15px;}
+.preview-scene .sample-stats > div {min-width: 0;}
+.preview-scene .sample-stats > div + div {border-left: 1px solid #e7ebe4; padding-left: 17px;}
+.preview-scene .sample-stats > div > span {display: block; font-size: 10px; color: #75827b; margin-bottom: 2px;}
+.preview-scene .sample-stats strong {font-size: 26px; font-weight: 550; letter-spacing: -1px; line-height: 1.5; white-space: nowrap;}
+.preview-scene .sample-stats strong span {font-size: 15px; font-weight: 400; color: #8b9690;}
+.preview-scene .preview-chart-label {display: flex; justify-content: space-between; font-size: 9px; gap: 10px;}
+.preview-scene .preview-chart-label > span + span {font-size: 7px; color: #7b8881; display: flex; align-items: center; gap: 4px;}
+.preview-scene .preview-chart-label i {display: inline-block; width: 5px; height: 5px; border-radius: 1px;}
+.preview-scene .legend-income {background: #4e7b65;}
+.preview-scene .legend-expense {background: #d1ddbd;}
+.preview-scene .bar-chart {display: flex; justify-content: space-around; height: 146px; margin-top: 14px; background: repeating-linear-gradient(to top, transparent 0, transparent 31px, #eff1ec 32px, #eff1ec 33px); border-bottom: 1px solid #e5e9df; padding-top: 5px;}
+.preview-scene .bar-group {height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 7px; flex: 1; min-width: 0;}
+.preview-scene .bar-pair {display: flex; align-items: flex-end; height: 100%; gap: 5px;}
+.preview-scene .bar-pair span {display: block; width: 21px; background: #4e7b65; border-radius: 3px 3px 0 0;}
+.preview-scene .bar-pair span + span {background: #d1ddbd;}
+.preview-scene .bar-group > span {font-size: 8px; color: #7b887e; background: white; width: 100%; text-align: center; padding-top: 4px;}
+.preview-scene .close-progress {display: flex; align-items: center; gap: 10px; padding-top: 17px; margin-top: 10px; border-top: 1px solid #edf0e8;}
+.preview-scene .check-circle {width: 25px; height: 25px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; background: #e7efdd; color: var(--teal); border-radius: 50%;}
+.preview-scene .check-circle svg {width: 13px; height: 13px;}
+.preview-scene .close-progress strong {display: block; font-size: 10px; font-weight: 550;}
+.preview-scene .close-progress div > span {font-size: 8px; color: #78877b; display: block;}
+.preview-scene .floating-note {position: absolute; bottom: 25px; left: -18px; display: flex; align-items: center; gap: 13px; min-width: 290px; background: #fff; border: 1px solid #e4e8df; padding: 15px 20px; border-radius: 7px; box-shadow: 0 12px 25px -15px #1c493a3b; transform: rotate(1deg);}
+.preview-scene .note-icon {display: flex; padding: 10px; background: #e9efde; border-radius: 5px; color: var(--teal);}
+.preview-scene .note-icon svg {width: 20px; height: 20px;}
+.preview-scene .floating-note strong {display: block; font-size: 11px; font-weight: 600;}
+.preview-scene .floating-note div > span {display: block; font-size: 10px; color: #7d8980;}
+.preview-scene .tiny-star {color: #8fa77a; margin-left: 10px;}
+.preview-scene .scene-caption {position: absolute; bottom: 0; right: 10px; color: #74816f; font-size: 8px; letter-spacing: .3px;}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .preview-scene {padding-right: 4px; padding-left: 4px;}
+  .preview-scene .close-body {padding: 19px;}
+  .preview-scene .sample-stats {padding: 14px 13px; gap: 10px;}
+  .preview-scene .sample-stats > div + div {padding-left: 13px;}
+  .preview-scene .sample-stats strong {font-size: 22px;}
+  .preview-scene .sample-stats strong span {font-size: 12px;}
+  .preview-scene .bar-pair span {width: 17px;}
+  .preview-scene .floating-note {min-width: 260px; padding: 12px 16px; left: -12px;}
+}
+@media (min-width: 761px) and (max-width: 880px) {
+  .preview-scene .close-body {padding: 16px;}
+  .preview-scene .close-title h2 {font-size: 19px;}
+  .preview-scene .sample-stats strong {font-size: 19px;}
+  .preview-scene .sample-stats {padding: 12px 10px; gap: 8px;}
+  .preview-scene .sample-stats > div + div {padding-left: 10px;}
+  .preview-scene .bar-pair {gap: 4px;}
+  .preview-scene .bar-pair span {width: 14px;}
+}
+@media (max-width: 760px) {
+  .preview-scene {max-width: 510px; padding-top: 24px; padding-bottom: 100px; margin-bottom: 2px;}
+  .preview-scene .floating-note {left: -4px;}
+}
+@media (max-width: 520px) {
+  .preview-scene {padding: 20px 5px 96px;}
+  .preview-scene .close-window {transform: rotate(-1.5deg);}
+  .preview-scene .window-bar {height: 33px; font-size: 6px; letter-spacing: 1px; padding: 0 13px;}
+  .preview-scene .close-body {padding: 19px 17px;}
+  .preview-scene .close-title {margin-bottom: 17px;}
+  .preview-scene .close-title h2 {font-size: 19px;}
+  .preview-scene .preview-kicker {font-size: 7px;}
+  .preview-scene .sample-tag {font-size: 8px; padding: 4px 7px;}
+  .preview-scene .sample-stats {padding: 13px 12px; gap: 10px; margin-bottom: 21px;}
+  .preview-scene .sample-stats > div > span {font-size: 9px;}
+  .preview-scene .sample-stats > div + div {padding-left: 12px;}
+  .preview-scene .sample-stats strong {font-size: 23px;}
+  .preview-scene .sample-stats strong span {font-size: 12px;}
+  .preview-scene .bar-chart {height: 125px;}
+  .preview-scene .bar-pair {gap: 4px;}
+  .preview-scene .bar-pair span {width: 17px;}
+  .preview-scene .floating-note {min-width: 255px; padding: 11px 14px; gap: 10px; bottom: 23px;}
+  .preview-scene .floating-note strong {font-size: 10px;}
+  .preview-scene .floating-note div > span {font-size: 9px;}
+  .preview-scene .note-icon {padding: 8px;}
+  .preview-scene .tiny-star {margin-left: 5px;}
+  .preview-scene .scene-caption {font-size: 7px; right: 4px;}
+}
+@media (max-width: 360px) {
+  .preview-scene .close-body {padding: 16px 13px;}
+  .preview-scene .sample-stats {padding: 11px 9px; gap: 7px;}
+  .preview-scene .sample-stats > div + div {padding-left: 9px;}
+  .preview-scene .sample-stats strong {font-size: 20px;}
+  .preview-scene .sample-stats strong span {font-size: 11px;}
+  .preview-scene .bar-pair span {width: 14px;}
+  .preview-scene .preview-chart-label {font-size: 8px;}
+  .preview-scene .preview-chart-label > span + span {font-size: 6px;}
+}
