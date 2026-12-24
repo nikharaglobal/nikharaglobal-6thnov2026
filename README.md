@@ -1,4 +1,4 @@
-# Nikhara Global
+# Nikhara
 
 A responsive, original accounting-services website for US businesses. Built with HTML, CSS, and JavaScript; no framework, build step, paid theme, or server is required.
 
@@ -22,7 +22,7 @@ Then visit `http://localhost:4173`.
 
 ## Contact and inquiries
 
-The business name is **Nikhara Global**. The contact address is **support@nikharaglobal.com**.
+The business name is **Nikhara**. The contact address is **support@nikharaglobal.com**.
 
 The form prepares an email; it does not send or save submissions to a server. Visitors review the prepared inquiry and send it in their own email app, or copy it into webmail. The confirmation explicitly says the message has not yet been sent. No third-party form account or API key is needed. A managed form service or backend can be added later if automatic delivery is required.
 
@@ -49,4 +49,4 @@ Free plans, usage limits, and provider terms can change; no provider's lifetime 
 
 ## Content basis
 
-The user requested a site with a service-first structure inspired by https://bookeepingglobal.com/. Nikhara Global has its own design, wording, logo treatment, imagery, and interactions. Accounting resource articles provide general educational information; engagements, professional requirements, and service scope must be agreed separately.
+The user requested a site with a service-first structure inspired by https://bookeepingglobal.com/. Nikhara has its own design, wording, logo treatment, imagery, and interactions. Accounting resource articles provide general educational information; engagements, professional requirements, and service scope must be agreed separately.

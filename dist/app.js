@@ -416,7 +416,7 @@
     const value = key => String(data.get(key) || '').trim();
     const subject = `Accounting inquiry: ${value('service')}`;
     const body = [
-      'Hello Nikhara Global,', '', 'I would like to discuss accounting support for my business.', '',
+      'Hello Nikhara,', '', 'I would like to discuss accounting support for my business.', '',
       `Name: ${value('name')}`, `Work email: ${value('email')}`, `Company: ${value('company') || 'Not provided'}`,
       `Service: ${value('service')}`, '', 'About our needs:', value('message') || 'I would like help defining the right scope.', '',
       'Please contact me using the work email above.'
@@ -453,7 +453,7 @@
     terms: {
       title: 'Website Terms',
       blocks: [
-        ['About this website', 'This website introduces the accounting support services of Nikhara Global. Its content is general information and an invitation to discuss a service scope. Reading this website or sending an inquiry does not establish a client engagement.'],
+        ['About this website', 'This website introduces the accounting support services of Nikhara. Its content is general information and an invitation to discuss a service scope. Reading this website or sending an inquiry does not establish a client engagement.'],
         ['Services and responsibilities', 'Fees, deliverables, timelines, access permissions, confidentiality requirements, and responsibilities are defined in a separate written agreement. Your business retains the approvals and decisions assigned to it in that agreement. Website descriptions do not guarantee particular financial results.'],
         ['Educational resources', 'Articles and insights are general educational information. They are not individualized tax, legal, investment, audit, or assurance advice. Consult an appropriately qualified adviser about requirements that apply to your business.'],
         ['Software names and website availability', 'QuickBooks, Sage, Xero, and Zoho Books are the property of their respective owners. Mentioning them does not imply partnership, endorsement, or certification. Software suitability and editions are confirmed during discovery. Website and email availability depend on the relevant service providers.'],
@@ -465,7 +465,7 @@
     const policy = policies[button.dataset.policy];
     if (!policy) return;
     showDialog(() => {
-      heading('NIKHARA GLOBAL', policy.title);
+      heading('NIKHARA', policy.title);
       policy.blocks.forEach(([title, text]) => content.append(el('h3', title), el('p', text)));
     });
   }));
